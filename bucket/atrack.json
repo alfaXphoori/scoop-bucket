@@ -1,19 +1,19 @@
 {
-    "version": "0.17.4",
+    "version": "0.18.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alfaXphoori/AgentTrack/releases/download/v0.17.4/AgentTrack_Windows_x86_64.zip",
+            "url": "https://github.com/alfaXphoori/AgentTrack/releases/download/v0.18.0/AgentTrack_Windows_x86_64.zip",
             "bin": [
                 "atrack.exe"
             ],
-            "hash": "d8bc6b44bd8a5e8a03c8951b8455c600708402a3cab4bcf6b4f65a454652f75a"
+            "hash": "b542b59593b834deec23a444be34ad28206c048376a1d5e22fd308dd02fba4d2"
         },
         "arm64": {
-            "url": "https://github.com/alfaXphoori/AgentTrack/releases/download/v0.17.4/AgentTrack_Windows_arm64.zip",
+            "url": "https://github.com/alfaXphoori/AgentTrack/releases/download/v0.18.0/AgentTrack_Windows_arm64.zip",
             "bin": [
                 "atrack.exe"
             ],
-            "hash": "8750cf77f475e75bbff0b75499e7b4aa27e142b13bb4b995e0c230b66bb660a0"
+            "hash": "e260538c388fcb092e7ff6e9bca355d9bcf34f343e822bbc6f1de0140b122840"
         }
     },
     "homepage": "https://github.com/alfaXphoori/AgentTrack",
